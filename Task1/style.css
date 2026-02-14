@@ -1,0 +1,123 @@
+body{
+    background:#dcdcdc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+  }
+
+.tittlepic img{
+    height: 250px;
+    width: 100%;
+    border-radius: 5%;
+}
+
+.profilepic img{
+  position: relative;
+  top: -70px;
+  border: 5px solid white;
+    height: 200px;
+    border-radius: 50%;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+}
+
+.name p{
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 700;
+    font-style: normal;
+    letter-spacing: 1px;
+}
+
+.about p{
+    font-family: "Manrope", sans-serif;
+    font-optical-sizing: auto;
+    font-weight: 500;
+    font-style: normal;
+    color: rgb(180, 180, 180);
+}
+
+/* .button{
+    display: flex;
+    float: inline-end;
+    background-color: aliceblue;
+    border-radius: 30%;
+    padding: 5px 15px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+} */
+
+.button{
+    display: flex;
+    align-items: center;        
+    justify-content: center;   
+    gap: 8px;                   
+    background-color: aliceblue;
+    border-radius: 30px;       
+    padding: 8px 18px;
+    box-shadow: 0 20px 40px rgba(0,0,0,0.15);
+}
+.button p{
+    margin: 0;
+}
+
+ 
+.features{
+    background:white;
+    width:600px;
+    padding:80px 60px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+    text-align:left;
+  }  
+
+
+  .footer {
+    display: flex;
+    justify-content: space-evenly
+  }
+
+  .footer p{
+    color: rgb(180, 180, 180);
+  }
+
+  .connection {
+    position: absolute;
+    left:260px;
+    display: flex;
+    justify-content: space-between;
+    gap: 150px;
+  }
+
+.colors{
+    height: 5px;
+    width: 200;
+    border:none;
+    margin: 20px 0;
+    background: repeating-linear-gradient(
+        to right,
+        pink,
+        white 1px,
+        rgb(206, 65, 199)  10px,
+        white 1px,
+        rgb(187, 88, 207) 70px,
+        white 1px,
+        red 150px,
+        white 1px,
+        red 75px,
+        white 10px,
+        rgb(255, 164, 27) 290px,
+        white 1px,
+        orange 50px,
+        white 1px,
+        rgb(252, 248, 23)  440px,
+        white 1px,
+        rgb(131, 216, 131)  60px,
+        white 1px,
+        rgb(17, 117, 22)
+        
+)}
+
+.experiance{
+    position: absolute;
+    top: 450px;
+}

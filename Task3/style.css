@@ -1,0 +1,30 @@
+body{
+    background:#dcdcdc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    background-color: pink;
+    border-radius: 10px;
+}
+
+.features{
+    background:white;
+    height: 800px;
+    width:900px;
+    padding:80px 60px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+    border-radius: 10px;
+  }  
+
+.right p{
+    font-family: "M PLUS Rounded 1c", sans-serif;
+  font-weight: 400;
+  font-style: normal;
+  }
+
+  .footer p:hover{
+    color: white;
+    background-color: pink;
+  }

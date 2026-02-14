@@ -1,0 +1,54 @@
+/* body{
+    background-color: blueviolet;
+    border-radius: 10px;
+} */
+body{
+    background:#dcdcdc;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    height:100vh;
+    margin:0;
+    background-color: blueviolet;
+    border-radius: 10px;
+  }
+.features{
+    background:white;
+    width:600px;
+    padding:80px 60px;
+    box-shadow:0 20px 40px rgba(0,0,0,0.15);
+    border-radius: 10px;
+  }  
+
+.arrow i{
+  display: inline-block;
+  position: absolute;
+  padding: 10px 5px;
+  color: white;
+}
+
+.backgroundColor {
+  display: inline-block;
+  background-color: blue;
+  height: 35px;
+  width: 400px;
+}
+
+.text p{
+  font-family: "Montserrat", sans-serif;
+  font-optical-sizing: auto;
+  font-weight: 100;
+  font-style: normal;
+}
+
+  .chair hr{
+    position: absolute;
+    width: 150px;
+    height: 3px;
+    background-color: rgb(29, 89, 252);
+
+  }
+
+  .bodyitems{
+    position: relative;
+  }
